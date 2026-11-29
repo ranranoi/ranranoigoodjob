@@ -2,6 +2,16 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-11-29T03:35:50.782202Z",
+      "saramin_count": 0,
+      "wanted_count": 0,
+      "new_count": 0,
+      "scores": [],
+      "matched_count": 0,
+      "email_sent": false
+    },
+    {
+      "status": "success",
       "timestamp": "2026-11-28T04:37:32.204445Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -551,16 +561,6 @@
     {
       "status": "success",
       "timestamp": "2026-10-11T01:44:10.659726Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-10-10T02:11:55.328616Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2016,9 +2016,9 @@
     }
   ],
   "totals": {
-    "runs": 162,
+    "runs": 163,
     "jobs_matched": 143,
     "emails_sent": 23
   },
-  "last_updated": "2026-11-28T04:37:32.204474Z"
+  "last_updated": "2026-11-29T03:35:50.782222Z"
 }
