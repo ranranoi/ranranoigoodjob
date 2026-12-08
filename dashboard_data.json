@@ -2,6 +2,34 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-12-08T08:04:40.898215Z",
+      "saramin_count": 0,
+      "wanted_count": 34,
+      "new_count": 17,
+      "scores": [
+        50,
+        20,
+        45,
+        45,
+        20,
+        45,
+        75,
+        30,
+        30,
+        75,
+        85,
+        40,
+        30,
+        20,
+        50,
+        20,
+        25
+      ],
+      "matched_count": 3,
+      "email_sent": true
+    },
+    {
+      "status": "success",
       "timestamp": "2026-12-07T04:06:50.386459Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -571,16 +599,6 @@
     {
       "status": "success",
       "timestamp": "2026-10-20T01:39:13.484936Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-10-19T00:58:59.432854Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2073,12 +2091,42 @@
       "score": 90,
       "reason": "커머스 및 플랫폼 PM 경험과 5년 차 경력이 알스퀘어의 서비스 기획 직무에 매우 적합함.",
       "scored_at": "2026-12-03T22:01:48.362619Z"
+    },
+    {
+      "title": "서비스 기획 PM",
+      "company": "씨메스로보틱스",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402275",
+      "source": "wanted",
+      "score": 75,
+      "reason": "5년차 경력과 커머스·플랫폼 기획 역량이 부합하나 로보틱스 도메인과의 연관성은 보통입니다.",
+      "scored_at": "2026-12-08T08:04:40.898215Z"
+    },
+    {
+      "title": "[베리시] 그로스 PM (Problem Solver)",
+      "company": "딥다이브",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402011",
+      "source": "wanted",
+      "score": 75,
+      "reason": "커머스 및 그로스 역량이 일치하나, 회사 규모 정보가 부족합니다.",
+      "scored_at": "2026-12-08T08:04:40.898215Z"
+    },
+    {
+      "title": "Web3 결제(스테이블코인 등) 서비스 PM",
+      "company": "신한카드",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/401998",
+      "source": "wanted",
+      "score": 85,
+      "reason": "대기업 금융사 PM 공고로, 핀테크·결제 및 서비스기획 역량이 잘 부합함.",
+      "scored_at": "2026-12-08T08:04:40.898215Z"
     }
   ],
   "totals": {
-    "runs": 171,
-    "jobs_matched": 147,
-    "emails_sent": 24
+    "runs": 172,
+    "jobs_matched": 150,
+    "emails_sent": 25
   },
-  "last_updated": "2026-12-07T04:06:50.386489Z"
+  "last_updated": "2026-12-08T08:04:57.472783Z"
 }
