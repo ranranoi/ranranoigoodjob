@@ -2,6 +2,31 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-12-11T11:58:09.283659Z",
+      "saramin_count": 0,
+      "wanted_count": 29,
+      "new_count": 14,
+      "scores": [
+        85,
+        45,
+        75,
+        85,
+        10,
+        30,
+        95,
+        10,
+        20,
+        20,
+        85,
+        15,
+        35,
+        85
+      ],
+      "matched_count": 6,
+      "email_sent": true
+    },
+    {
+      "status": "success",
       "timestamp": "2026-12-10T11:10:11.062755Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -589,16 +614,6 @@
     {
       "status": "success",
       "timestamp": "2026-10-23T01:21:04.598717Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-10-22T01:22:29.441048Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2121,12 +2136,72 @@
       "score": 85,
       "reason": "대기업 금융사 PM 공고로, 핀테크·결제 및 서비스기획 역량이 잘 부합함.",
       "scored_at": "2026-12-08T08:04:40.898215Z"
+    },
+    {
+      "title": "[서비스기획] OS 서비스기획 담당",
+      "company": "스마트스코어",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402448",
+      "source": "wanted",
+      "score": 85,
+      "reason": "커머스 및 플랫폼 서비스 기획 역량이 잘 부합하나 OS 전문 기획 경험은 다소 아쉽습니다.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - [SOUTH KOREA] (Hybrid)",
+      "company": "에스에이피(SAP)",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/403080",
+      "source": "wanted",
+      "score": 75,
+      "reason": "글로벌 IT 대기업 SAP의 서울 근무 PM 공고로 조건이 좋으나, 구직자의 주력인 커머스/핀테크 제품 기획과 직무 결이 약간 다릅니다.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "앱/웹 서비스 기획 (PM)",
+      "company": "넥스트그라운드",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/403002",
+      "source": "wanted",
+      "score": 85,
+      "reason": "5년차 PM 역량과 일치하나, 넥스트그라운드 기업 규모 정보가 불확실해 보수적으로 산정함.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "[쿠팡] 카탈로그 운영 이슈 관리 및 프로세스 개선 PM",
+      "company": "쿠팡",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402889",
+      "source": "wanted",
+      "score": 95,
+      "reason": "대규모 커머스 운영 및 프로세스 개선 경험이 쿠팡의 PM 직무와 완벽히 부합합니다.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "[AX Dept] FDPM (Forward Deployed Product Manager)",
+      "company": "뷰티셀렉션",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402702",
+      "source": "wanted",
+      "score": 85,
+      "reason": "AI 활용 역량과 프로덕트 기획 능력을 겸비해 FDPM 직무와 매우 잘 맞습니다.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "Product Manager (PM)",
+      "company": "바로팜",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/402420",
+      "source": "wanted",
+      "score": 85,
+      "reason": "커머스 및 플랫폼 PM 역량이 일치하며 서울 근무 조건에 부합합니다.",
+      "scored_at": "2026-12-11T11:58:09.283659Z"
     }
   ],
   "totals": {
-    "runs": 174,
-    "jobs_matched": 150,
-    "emails_sent": 25
+    "runs": 175,
+    "jobs_matched": 156,
+    "emails_sent": 26
   },
-  "last_updated": "2026-12-10T11:10:11.062777Z"
+  "last_updated": "2026-12-11T11:58:22.035898Z"
 }
