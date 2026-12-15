@@ -2,6 +2,34 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-12-15T16:34:33.906966Z",
+      "saramin_count": 0,
+      "wanted_count": 30,
+      "new_count": 17,
+      "scores": [
+        65,
+        20,
+        85,
+        35,
+        65,
+        20,
+        45,
+        45,
+        45,
+        10,
+        10,
+        10,
+        50,
+        25,
+        75,
+        10,
+        85
+      ],
+      "matched_count": 3,
+      "email_sent": true
+    },
+    {
+      "status": "success",
       "timestamp": "2026-12-14T10:34:59.033660Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -604,16 +632,6 @@
     {
       "status": "success",
       "timestamp": "2026-10-27T01:55:30.926445Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-10-26T01:03:46.990019Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2196,12 +2214,42 @@
       "score": 85,
       "reason": "커머스 및 플랫폼 PM 역량이 일치하며 서울 근무 조건에 부합합니다.",
       "scored_at": "2026-12-11T11:58:09.283659Z"
+    },
+    {
+      "title": "프로덕트 매니저(PM/PO)",
+      "company": "앱솔브랩(셀리맥스)",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/403516",
+      "source": "wanted",
+      "score": 85,
+      "reason": "셀리맥스는 탄탄한 커머스 브랜드로, 구직자의 4년 커머스 CPO 경력과 완벽히 일치합니다.",
+      "scored_at": "2026-12-15T16:34:33.906966Z"
+    },
+    {
+      "title": "에이전시 사업부 AI 기반 프로덕트 매니저 (PM / 서비스 기획·운영)",
+      "company": "머스트핀테크",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/403191",
+      "source": "wanted",
+      "score": 75,
+      "reason": "핀테크 도메인과 AI 활용 역량이 일치하나, 회사 규모와 상세 요건 확인이 필요합니다.",
+      "scored_at": "2026-12-15T16:34:33.906966Z"
+    },
+    {
+      "title": "프로덕트 매니저(PM)",
+      "company": "미스터픽(첫차)",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/403118",
+      "source": "wanted",
+      "score": 85,
+      "reason": "중고차 플랫폼 첫차(미스터픽)의 PM 직무로, 5년 차 프로덕트 기획 역량과 커머스·플랫폼 경험이 잘 부합함.",
+      "scored_at": "2026-12-15T16:34:33.906966Z"
     }
   ],
   "totals": {
-    "runs": 178,
-    "jobs_matched": 156,
-    "emails_sent": 26
+    "runs": 179,
+    "jobs_matched": 159,
+    "emails_sent": 27
   },
-  "last_updated": "2026-12-14T10:34:59.033696Z"
+  "last_updated": "2026-12-15T16:34:52.364355Z"
 }
