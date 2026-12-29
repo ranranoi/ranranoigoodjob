@@ -2,6 +2,24 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-12-29T04:35:36.717982Z",
+      "saramin_count": 0,
+      "wanted_count": 26,
+      "new_count": 7,
+      "scores": [
+        45,
+        85,
+        65,
+        60,
+        55,
+        45,
+        50
+      ],
+      "matched_count": 1,
+      "email_sent": true
+    },
+    {
+      "status": "success",
       "timestamp": "2026-12-28T02:43:36.248062Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -659,16 +677,6 @@
     {
       "status": "success",
       "timestamp": "2026-11-10T04:31:54.979293Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-11-09T02:30:01.917470Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2321,12 +2329,22 @@
       "score": 85,
       "reason": "커머스 및 플랫폼 PM 경험과 5년차 경력이 쿠팡 B2B PM 직무와 잘 부합합니다.",
       "scored_at": "2026-12-25T02:56:50.337282Z"
+    },
+    {
+      "title": "[비알피커넥트] 데이터 프로젝트 매니저(PM)",
+      "company": "바로팜",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/405259",
+      "source": "wanted",
+      "score": 85,
+      "reason": "커머스 및 데이터 기반 PM 경험과 잘 부합하는 공고입니다.",
+      "scored_at": "2026-12-29T04:35:36.717982Z"
     }
   ],
   "totals": {
-    "runs": 192,
-    "jobs_matched": 163,
-    "emails_sent": 29
+    "runs": 193,
+    "jobs_matched": 164,
+    "emails_sent": 30
   },
-  "last_updated": "2026-12-28T02:43:36.248086Z"
+  "last_updated": "2026-12-29T04:35:44.459327Z"
 }
