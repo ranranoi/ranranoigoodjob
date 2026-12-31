@@ -2,6 +2,29 @@
   "runs": [
     {
       "status": "success",
+      "timestamp": "2026-12-31T03:30:43.271598Z",
+      "saramin_count": 0,
+      "wanted_count": 26,
+      "new_count": 12,
+      "scores": [
+        25,
+        75,
+        90,
+        40,
+        20,
+        30,
+        50,
+        85,
+        15,
+        75,
+        65,
+        10
+      ],
+      "matched_count": 4,
+      "email_sent": true
+    },
+    {
+      "status": "success",
       "timestamp": "2026-12-30T03:20:43.877140Z",
       "saramin_count": 0,
       "wanted_count": 0,
@@ -667,16 +690,6 @@
     {
       "status": "success",
       "timestamp": "2026-11-12T03:41:26.273134Z",
-      "saramin_count": 0,
-      "wanted_count": 0,
-      "new_count": 0,
-      "scores": [],
-      "matched_count": 0,
-      "email_sent": false
-    },
-    {
-      "status": "success",
-      "timestamp": "2026-11-11T02:38:10.742556Z",
       "saramin_count": 0,
       "wanted_count": 0,
       "new_count": 0,
@@ -2339,12 +2352,52 @@
       "score": 85,
       "reason": "커머스 및 데이터 기반 PM 경험과 잘 부합하는 공고입니다.",
       "scored_at": "2026-12-29T04:35:36.717982Z"
+    },
+    {
+      "title": "[어반스테이] 서비스 기획자(PM)",
+      "company": "핸디즈",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/405608",
+      "source": "wanted",
+      "score": 75,
+      "reason": "커머스 및 플랫폼 서비스 기획 역량이 잘 부합하나, 상세 자격요건 정보가 부족합니다.",
+      "scored_at": "2026-12-31T03:30:43.271598Z"
+    },
+    {
+      "title": "프로덕트 매니저(PM, 신입~5년)",
+      "company": "포스타입",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/405554",
+      "source": "wanted",
+      "score": 90,
+      "reason": "5년차 PM 경력과 커머스·플랫폼 서비스 기획 역량이 공고 조건과 매우 잘 부합합니다.",
+      "scored_at": "2026-12-31T03:30:43.271598Z"
+    },
+    {
+      "title": "[베리시] 그로스 PM (Problem Solver)",
+      "company": "딥다이브",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/405413",
+      "source": "wanted",
+      "score": 85,
+      "reason": "커머스 및 그로스 경험이 풍부한 구직자에게 적합한 PM 직무 공고입니다.",
+      "scored_at": "2026-12-31T03:30:43.271598Z"
+    },
+    {
+      "title": "[톰(THOME)] 뷰티 디바이스 제품 PM",
+      "company": "앳홈",
+      "location": "서울",
+      "url": "https://www.wanted.co.kr/wd/405376",
+      "source": "wanted",
+      "score": 75,
+      "reason": "커머스 및 제품 PM 역량이 잘 맞으나, 뷰티 디바이스 도메인과의 연관성은 보통입니다.",
+      "scored_at": "2026-12-31T03:30:43.271598Z"
     }
   ],
   "totals": {
-    "runs": 194,
-    "jobs_matched": 164,
-    "emails_sent": 30
+    "runs": 195,
+    "jobs_matched": 168,
+    "emails_sent": 31
   },
-  "last_updated": "2026-12-30T03:20:43.877176Z"
+  "last_updated": "2026-12-31T03:30:55.160458Z"
 }
